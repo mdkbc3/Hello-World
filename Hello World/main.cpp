@@ -1,14 +1,12 @@
-//
-//  main.cpp
-//  Hello World
-//
-//  Created by Meagan Keys on 11/27/26.
-//
+// Meagan Keys
+// CSC.1202.801
+// Source Code Management 1
+// November 27, 2026
 
 #include <iostream>
 
-int main(int argc, const char * argv[]) {
-    // insert code here...
-    std::cout << "Hello, Universe!\n";
-    return EXIT_SUCCESS;
+int main() {
+   
+    cout << "Hello, Universe!" << endl;
+    return 0;
 }
